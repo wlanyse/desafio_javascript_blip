@@ -1,0 +1,47 @@
+class Heroi{
+	constructor(nome, idade, tipo, ataque){
+    	this.nome = nome
+        this.idade = idade
+        this.tipo = tipo
+	}
+    
+    atacar(){
+    	let ataque;
+        
+        
+    // Estrutura de decisão para definir o ataque conforme o tipo 
+    switch (this.tipo) { 
+    case "mago": ataque = "magia"; 
+    break; 
+    case "guerreiro": 
+    ataque = "espada"; 
+    break; 
+    case "monge": 
+    ataque = "artes marciais"; 
+    break; 
+    case "ninja": 
+    ataque = "shuriken"; 
+    break; 
+    default: 
+    ataque = "um ataque desconhecido"; 
+} 
+    
+    // Exibe a mensagem final 
+    console.log(`O ${this.tipo} atacou usando ${ataque}`); 
+    } 
+}
+
+// Criando alguns heróis
+const herois = [
+  new Heroi("Merlin", 150, "mago"),
+  new Heroi("Arthur", 30, "guerreiro"),
+  new Heroi("Shaolin", 40, "monge"),
+  new Heroi("Hanzo", 25, "ninja")
+];
+
+// Laço de repetição para mostrar os ataques
+for (let heroi of herois) {
+  heroi.atacar();
+}
+
+   
